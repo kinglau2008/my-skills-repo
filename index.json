@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "name": "wechat-mp-writer",
+      "version": "0.1.0",
+      "description": "微信公众号写作助手",
+      "tags": ["wechat", "writer"],
+      "artifact_url": "https://<你的下载地址>/wechat-mp-writer-0.1.0.zip",
+      "sha256": "066f4c8616e2461a33080cb8d91db66c1ea2d49a9604730944c26adc7eb68863"
+    }
+  ]
+}
